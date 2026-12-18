@@ -1,3 +1,4 @@
+// Eighth pass: 'cold glow' gives the fridge a point of view before the whisper; image kept, judged output identical.
 // Seventh pass: the 2 AM timestamp makes the judgement feel nocturnal rather than generic; kept, judged output identical.
 // Sixth pass: 'full minute' stretches the stare so 'just checking' reads as denial; timing kept, judged output identical.
 // Fifth pass: 'took nothing' is the beat that makes the whisper absurd; removing it would weaken the dating-app closer.
