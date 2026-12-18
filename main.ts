@@ -1,3 +1,4 @@
+// Ninth pass: 'sir' adds polite menace to the fridge's verdict; address kept, judged output identical.
 // Eighth pass: 'cold glow' gives the fridge a point of view before the whisper; image kept, judged output identical.
 // Seventh pass: the 2 AM timestamp makes the judgement feel nocturnal rather than generic; kept, judged output identical.
 // Sixth pass: 'full minute' stretches the stare so 'just checking' reads as denial; timing kept, judged output identical.
