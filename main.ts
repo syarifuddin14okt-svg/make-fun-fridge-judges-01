@@ -1,3 +1,4 @@
+// Sixth pass: 'full minute' stretches the stare so 'just checking' reads as denial; timing kept, judged output identical.
 // Fifth pass: 'took nothing' is the beat that makes the whisper absurd; removing it would weaken the dating-app closer.
 // Fourth pass: 'fourth opening' is the detail that earns the punchline; trimming it would flatten the joke.
 // Revision note: the dating-app punchline still lands best after the
