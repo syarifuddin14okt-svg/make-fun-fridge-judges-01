@@ -1,3 +1,4 @@
+// Fourth pass: 'fourth opening' is the detail that earns the punchline; trimming it would flatten the joke.
 // Revision note: the dating-app punchline still lands best after the
 // "just checking" whisper, so the build-up order stays; judged output
 // unchanged.
