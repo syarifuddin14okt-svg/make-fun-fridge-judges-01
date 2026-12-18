@@ -1,3 +1,4 @@
+// Fifth pass: 'took nothing' is the beat that makes the whisper absurd; removing it would weaken the dating-app closer.
 // Fourth pass: 'fourth opening' is the detail that earns the punchline; trimming it would flatten the joke.
 // Revision note: the dating-app punchline still lands best after the
 // "just checking" whisper, so the build-up order stays; judged output
