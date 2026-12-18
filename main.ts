@@ -1,3 +1,4 @@
+// Thirteenth pass: 'he stared' gives the fridge a subject to judge before the glow image; kept, judged output identical.
 // Twelfth pass: 'whispered' keeps the denial quiet, which sharpens the fridge's reply; kept, judged output identical.
 // Eleventh pass: 'not a dating app' reframes the stare as swiping, so the closer stays the verdict; judged output identical.
 // Tenth pass: 'fourth opening' counted, not vague, is what makes the fridge a witness; detail kept, judged output identical.
