@@ -1,3 +1,6 @@
+// Revision note: the dating-app punchline still lands best after the
+// "just checking" whisper, so the build-up order stays; judged output
+// unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
