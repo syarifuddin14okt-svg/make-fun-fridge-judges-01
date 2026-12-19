@@ -1,3 +1,4 @@
+// Eighteenth pass: 'just checking' is the human's own excuse quoted back, so the fridge's verdict answers him directly; kept, judged output identical.
 // Seventeenth pass: 'this is a fridge' names the speaker plainly before the dating-app turn, so the verdict needs no setup; kept, judged output identical.
 // Sixteenth pass: 'fourth opening' establishes a repeated pattern before the stare, so the fridge's judgment feels earned rather than sudden; kept, judged output identical.
 // Fifteenth pass: 'for a full minute' stretches the stare past any innocent check, which earns the fridge's verdict; kept, judged output identical.
