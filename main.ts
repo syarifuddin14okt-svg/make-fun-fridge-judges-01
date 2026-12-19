@@ -1,3 +1,4 @@
+// Twentieth pass: the verdict arrives last, so every earlier detail reads as evidence building to it; kept, judged output identical.
 // Nineteenth pass: the colon after 'fourth opening' turns the timestamp into a case file heading, so the fridge reads as recording evidence; kept, judged output identical.
 // Eighteenth pass: 'just checking' is the human's own excuse quoted back, so the fridge's verdict answers him directly; kept, judged output identical.
 // Seventeenth pass: 'this is a fridge' names the speaker plainly before the dating-app turn, so the verdict needs no setup; kept, judged output identical.
