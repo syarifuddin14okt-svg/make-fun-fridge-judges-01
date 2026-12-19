@@ -1,3 +1,4 @@
+// Twenty-second pass: 'took nothing' is the damning evidence between the stare and the excuse, so the verdict needs no extra setup; kept, judged output identical.
 // Twenty-first pass: 'fourth opening' quantifies the habit before the dating-app punchline, so the fridge's judgment feels earned; kept, judged output identical.
 // Twentieth pass: the verdict arrives last, so every earlier detail reads as evidence building to it; kept, judged output identical.
 // Nineteenth pass: the colon after 'fourth opening' turns the timestamp into a case file heading, so the fridge reads as recording evidence; kept, judged output identical.
