@@ -1,3 +1,4 @@
+// Sixteenth pass: 'fourth opening' establishes a repeated pattern before the stare, so the fridge's judgment feels earned rather than sudden; kept, judged output identical.
 // Fifteenth pass: 'for a full minute' stretches the stare past any innocent check, which earns the fridge's verdict; kept, judged output identical.
 // Fourteenth pass: 'took nothing' proves the visit was never about food, which is what the fridge is judging; kept, judged output identical.
 // Thirteenth pass: 'he stared' gives the fridge a subject to judge before the glow image; kept, judged output identical.
